@@ -143,8 +143,11 @@ The findings indicate that recovery depends less on aggressive discounting and m
 
 ---
 
-## 📞 Contact
+## 📞 Contacts & Links
 - **Name:** Ghulam Mustafa  
 - **Email:** ghulammustafa.ds.ai@gmail.com  
 - **LinkedIn:** https://www.linkedin.com/in/ghulam-mustafa-data-analyst  
-- **GitHub:** https://github.com/ghulammustafadsai-web  
+- **Video Overview :** https://youtu.be/x_ls17m7KBY
+- **Portfolio Website:** https://mustafads.me/
+- **Project Case STudy :** https://hot-girdle-a16.notion.site/Quick-Bite-Crisis-Recovery-Analysis-2e27b9ad8e33800fa31cdd565b8809ef
+- 
